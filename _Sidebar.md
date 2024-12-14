@@ -1,0 +1,1 @@
+## [Play WorldGuessr!](https://worldguessr.com)
