@@ -28,6 +28,8 @@ Example embed with query parameters:
 ></iframe>
 ```
 
+In non-html frameworks like React Native, you can use the `react-native-webview` package to embed and use the WorldGuessr `svEmbed` endpoint.
+
 ## Using `postMessage` API
 
 ### Handling `onLoad`
