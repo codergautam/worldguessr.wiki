@@ -24,4 +24,7 @@ For managing map interactions, **Leaflet** is employed. Leaflet is a lightweight
 
 Extents are used when selecting custom maps to restrict the default map space to a select area. All of these calculations are handled in the server, but need to be applied on the map whenever necessary.
 
-For example, selecting the USA map should adjust the map to only show USA in the beginning. Extents for major countries can be seen in [public/officialCountryMaps.json](https://github.com/codergautam/worldguessr/blob/master/public/officialCountryMaps.json). Extents for community maps will be sent via map endpoints. More on that when discussing the Map system.
+For example, selecting the USA map should adjust (zoom+pan) the map to only show USA. Extents for official countries can be seen in [public/officialCountryMaps.json](https://github.com/codergautam/worldguessr/blob/master/public/officialCountryMaps.json). 
+
+
+Extents for community maps are be sent via the map endpoints. More on that when discussing the Map system.
