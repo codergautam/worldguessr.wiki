@@ -1,6 +1,5 @@
-# Displaying a streetview
 
-You can embed the hosted version of the Street View from WorldGuessr (uses Google API) at `https://www.worldguessr.com/svEmbed` into your application. This guide will show you how to specify the props and use the `postMessage` API to handle `onLoad` and updates.
+You can embed the hosted version of the Street View from WorldGuessr (uses Google API) at `https://www.worldguessr.com/svEmbed` into your custom client to let players explore interactive locations. This guide will show you how to specify the props and use the `postMessage` API to handle `onLoad` and updates.
 
 ## Specifying Props
 
