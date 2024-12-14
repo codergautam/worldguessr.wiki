@@ -1,7 +1,7 @@
 The minimap is very important to provide a fun and accurate guessing experience. We prefer to use Google Maps tiles, primarily served on the url structure:
 
 ```
-https://mt{d}.google.com/vt/lyrs=y&x={x}&y={y}&z={z}
+https://mt{d}.google.com/vt/lyrs={lyrs}&x={x}&y={y}&z={z}
 ```
 
 Property | Description | Possible Values | Example | Use Case
