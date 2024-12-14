@@ -17,7 +17,7 @@ lyrs | Layer Type | Various options | h (roads), m (roadmap), p (terrain), r (al
 
 For managing map interactions, **Leaflet** is employed. Leaflet is a lightweight, open-source JavaScript library for interactive maps. It is highly flexible and provides easy integration with various map tile providers, including Google Maps.
 
-- **Leaflet** Documentation**:  [Leaflet Documentation](https://leafletjs.com/)
+- **Leaflet** Documentation:  [Leaflet Documentation](https://leafletjs.com/)
 
 
 ### Extents
