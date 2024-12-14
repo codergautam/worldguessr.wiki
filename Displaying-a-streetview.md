@@ -46,7 +46,7 @@ window.addEventListener("message", (event) => {
 
 To update props dynamically, you can use the `postMessage` API to send an `updateProps` message to the iframe. 
 
-**IMPORTANT**: Note that it is HIGHLY DISCOURAGED to change the latitude (`lat`) and longitude (`long`) using `postMessage` due to a memory leak bug on Google's end.
+**IMPORTANT**: Note that it is NOT SUPPORTED/CAN CAUSE CRASHES to change the latitude (`lat`) and longitude (`long`) using `postMessage` due to a memory leak bug on Google's end.
 
 For changing `lat` and `long`, you need to reload the entire iframe.
 
