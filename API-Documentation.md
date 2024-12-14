@@ -6,6 +6,7 @@ Feel free to make any suggestions in the Discord
 
 * [Displaying a streetview](https://github.com/codergautam/worldguessr/wiki/Displaying-a-streetview)
 * [Displaying a minimap](https://github.com/codergautam/worldguessr/wiki/Displaying-a-minimap)
+* Point system
 * Account System
 * Official/Community Maps
 * Singleplayer Mode
