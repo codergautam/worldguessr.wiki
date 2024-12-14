@@ -80,7 +80,7 @@ iframe.src = // updated url with props go here
 
 ## Internal Implementation
 
-Streetview integration is implemented through the use of 3 main components, the major being in components/streetview
+Streetview integration is implemented through the use of 2 main components in components/streetview
 
 https://github.com/codergautam/worldguessr/tree/master/components/streetview
 
