@@ -1,1 +1,3 @@
-## [Play WorldGuessr!](https://worldguessr.com)
+## WorldGuessr Wiki
+
+- [Home](https://github.com/codergautam/worldguessr/wiki)
