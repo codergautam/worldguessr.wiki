@@ -15,7 +15,7 @@ You can specify the following props as query parameters in the URL:
 | `showAnswer`   | boolean | A way to quickly remove all restrictions (nm,npz) so that the user can explore the surroundings after they had made their guess.                                              | `false` |
 | `hidden`       | boolean | Quickly hide/show the Street View without triggering refresh. You may prefer to do this externally, setting hidden to false always                                  | `false` |
 
-Example URL with query parameters:
+Example embed with query parameters:
 
 ```html
 <iframe
