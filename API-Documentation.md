@@ -6,13 +6,14 @@ Feel free to make any suggestions in the Discord
 
 * [Displaying a streetview](https://github.com/codergautam/worldguessr/wiki/Displaying-a-streetview)
 * [Displaying a minimap](https://github.com/codergautam/worldguessr/wiki/Displaying-a-minimap)
-* Point system
+* [Point system](https://github.com/codergautam/worldguessr/wiki/Point-system)
+
+To be added in the future:
+
 * Account System
 * Official/Community Maps
 * Singleplayer Mode
 * Leaderboard 
-
-To be added in the future:
 
 * Connecting to the Websocket server
 * Duels
